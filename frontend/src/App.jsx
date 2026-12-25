@@ -3,7 +3,7 @@ const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000";
 import "./App.css";
 
-import Login from "./components/auth/Login";
+import Login from "./components/auth/login";
 import Register from "./components/auth/Register";
 import OwnerDashboard from "./components/owner/OwnerDashboard";
 import AdminDashboard from "./components/admin/AdminDashboard";
