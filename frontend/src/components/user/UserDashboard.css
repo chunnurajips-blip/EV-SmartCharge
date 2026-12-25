@@ -1,0 +1,697 @@
+/* ==========================================
+   EV-SMARTCHARGE
+   CUSTOMER PORTAL - USER DASHBOARD
+   Dark Green Energy Theme
+========================================== */
+
+.user-dashboard,
+.user-dashboard * {
+  box-sizing: border-box;
+}
+
+.user-dashboard {
+  min-height: 100vh;
+  display: flex;
+  background: #07110f;
+  color: #e6f2ee;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.user-sidebar {
+  width: 255px;
+  min-height: 100vh;
+  background: #0b1915;
+  border-right: 1px solid #1d342b;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.user-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 35px;
+}
+
+.user-brand-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: #123e2d;
+  color: #53f3a2;
+  border-radius: 12px;
+  font-size: 23px;
+}
+
+.user-brand h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.user-brand span:last-child {
+  color: #7f9a8d;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.user-navigation {
+  display: grid;
+  gap: 9px;
+}
+
+.user-navigation button,
+.user-logout-button {
+  border: 0;
+  background: transparent;
+  color: #9cb3a8;
+  padding: 14px;
+  text-align: left;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.user-navigation button:hover,
+.user-navigation button.active {
+  background: #143a2b;
+  color: #5af0a5;
+}
+
+.user-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid #1d342b;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #17432f;
+  color: #5af0a5;
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+.user-profile strong,
+.user-profile span {
+  display: block;
+}
+
+.user-profile strong {
+  font-size: 12px;
+}
+
+.user-profile span {
+  color: #829c8f;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.user-logout-button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.user-logout-button:hover {
+  background: #35201e;
+  color: #ff8e7d;
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.user-main {
+  min-width: 0;
+  flex: 1;
+  padding: 32px;
+}
+
+.user-topbar,
+.user-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.user-eyebrow,
+.user-section-heading > div > span,
+.user-welcome-card > div > span {
+  color: #58e9a0;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  font-weight: 700;
+}
+
+.user-topbar h1 {
+  font-size: 25px;
+  margin: 8px 0 10px;
+}
+
+.user-refresh-button,
+.user-text-button {
+  background: #123526;
+  border: 1px solid #245b41;
+  color: #64eca7;
+  border-radius: 8px;
+  padding: 11px 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.user-refresh-button:hover,
+.user-text-button:hover {
+  background: #1a5036;
+}
+
+/* ==========================================
+   WELCOME SECTION
+========================================== */
+
+.user-welcome-card {
+  margin-top: 30px;
+  min-height: 190px;
+  padding: 30px;
+  border-radius: 16px;
+  background: linear-gradient(115deg, #103c2b, #10271e 65%, #163b2d);
+  border: 1px solid #286344;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user-welcome-card h2 {
+  font-size: 29px;
+  margin: 12px 0;
+}
+
+.user-welcome-card p {
+  color: #b4cfc0;
+  font-size: 13px;
+  max-width: 530px;
+  line-height: 1.7;
+}
+
+.user-welcome-icon {
+  font-size: 75px;
+  color: #64efa8;
+  padding: 15px;
+}
+
+/* ==========================================
+   STATISTICS
+========================================== */
+
+.user-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.user-stat-card,
+.user-content-card {
+  background: #0d1b16;
+  border: 1px solid #1e392d;
+  border-radius: 13px;
+  padding: 22px;
+}
+
+.user-stat-card span {
+  display: block;
+  color: #9bb5a7;
+  font-size: 12px;
+}
+
+.user-stat-card strong {
+  display: block;
+  font-size: 28px;
+  color: #63eca6;
+  margin-top: 13px;
+}
+
+/* ==========================================
+   CONTENT SECTIONS
+========================================== */
+
+.user-content-card {
+  margin-bottom: 22px;
+}
+
+.user-section-heading {
+  margin-bottom: 22px;
+}
+
+.user-section-heading h2 {
+  font-size: 19px;
+  margin: 8px 0 0;
+}
+
+/* ==========================================
+   LIVE SESSION
+========================================== */
+
+.user-live-badge,
+.user-availability-badge,
+.user-history-status {
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #153e2c;
+  color: #6bf0aa;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.user-active-session {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px;
+  border-radius: 11px;
+  background: #10271d;
+  border: 1px solid #285b40;
+}
+
+.user-active-label {
+  color: #5deba1;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.user-active-session h3 {
+  margin: 10px 0;
+}
+
+.user-active-session p {
+  color: #9bb5a7;
+  font-size: 12px;
+}
+
+.user-end-button {
+  background: #8c302b;
+  color: white;
+  border: 0;
+  padding: 13px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.user-end-button:hover:not(:disabled) {
+  background: #aa3d35;
+}
+
+.user-end-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.user-empty-state {
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.user-empty-state > span {
+  font-size: 38px;
+}
+
+.user-empty-state h3 {
+  margin: 12px 0;
+}
+
+.user-empty-state p {
+  color: #9bb5a7;
+  font-size: 13px;
+}
+
+.user-empty-state button {
+  background: #1a7046;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.user-empty-state button:hover {
+  background: #23945b;
+}
+
+/* ==========================================
+   CHARGING STATION GRID
+========================================== */
+
+.user-station-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+
+  /* Heading-to-card spacing */
+  margin-top: 0;
+}
+
+.user-station-card {
+  background: #10231a;
+  border: 1px solid #234b36;
+  border-radius: 12px;
+  padding: 20px;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.user-station-card:hover {
+  border-color: #39865a;
+  transform: translateY(-2px);
+}
+
+.user-station-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user-station-icon {
+  color: #5eeda3;
+  font-size: 27px;
+}
+
+.user-station-card h3 {
+  font-size: 15px;
+  margin: 18px 0 8px;
+}
+
+.user-station-card p {
+  color: #9cb4a7;
+  font-size: 12px;
+  min-height: 18px;
+}
+
+.user-availability {
+  display: block;
+  color: #5deba1;
+  font-size: 11px;
+  margin-top: 14px;
+}
+
+.user-availability-badge.available {
+  background: #153e2c;
+  color: #6bf0aa;
+}
+
+.user-availability-badge.full {
+  background: #472523;
+  color: #ff9387;
+}
+
+.user-station-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+  font-size: 11px;
+}
+
+.user-station-detail span {
+  color: #91aa9d;
+}
+
+.user-start-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #1a7046;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.user-start-button:hover:not(:disabled) {
+  background: #23945b;
+}
+
+.user-start-button:disabled {
+  background: #283b32;
+  color: #8a9c91;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   MESSAGES
+========================================== */
+
+.user-info-message,
+.user-success-message,
+.user-error-message {
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 12px;
+}
+
+.user-info-message {
+  background: #172e36;
+  color: #91d9ed;
+}
+
+.user-success-message {
+  background: #153e2c;
+  color: #78f2b1;
+}
+
+.user-error-message {
+  background: #472523;
+  color: #ffaaa0;
+}
+
+/* ==========================================
+   CHARGING HISTORY TABLE
+========================================== */
+
+.user-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+  font-size: 12px;
+}
+
+.user-table th {
+  color: #70e8a9;
+  background: #14271e;
+  text-align: left;
+}
+
+.user-table th,
+.user-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #20382d;
+}
+
+.user-table td {
+  color: #c0d0c7;
+}
+
+.user-history-status.completed {
+  color: #6bf0aa;
+}
+
+.user-history-status.active {
+  color: #f6cb73;
+  background: #46391e;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.user-footer {
+  text-align: center;
+  padding: 25px 10px 10px;
+  color: #789184;
+  font-size: 11px;
+}
+
+/* ==========================================
+   LOADING SCREEN
+========================================== */
+
+.user-loading-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #07110f;
+  color: #e6f2ee;
+}
+
+.user-loading-card {
+  text-align: center;
+  padding: 35px;
+}
+
+.user-loading-card h2 {
+  color: #5deba1;
+}
+
+.user-loading-card p {
+  color: #9bb5a7;
+}
+
+/* ==========================================
+   RESPONSIVE - TABLET
+========================================== */
+
+@media (max-width: 1100px) {
+  .user-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .user-station-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==========================================
+   RESPONSIVE - MOBILE
+========================================== */
+
+@media (max-width: 750px) {
+  .user-dashboard {
+    display: block;
+  }
+
+  .user-sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 16px;
+  }
+
+  .user-brand {
+    padding-bottom: 16px;
+  }
+
+  .user-navigation {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .user-navigation button {
+    padding: 11px 7px;
+    text-align: center;
+    font-size: 11px;
+  }
+
+  .user-sidebar-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 14px;
+  }
+
+  .user-logout-button {
+    width: auto;
+    margin: 0;
+  }
+
+  .user-main {
+    padding: 20px 14px;
+  }
+
+  .user-welcome-card {
+    padding: 22px;
+  }
+
+  .user-welcome-card h2 {
+    font-size: 22px;
+  }
+
+  .user-welcome-icon {
+    font-size: 40px;
+  }
+
+  .user-station-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-active-session {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* ==========================================
+   RESPONSIVE - SMALL MOBILE
+========================================== */
+
+@media (max-width: 450px) {
+  .user-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .user-stat-card {
+    padding: 15px;
+  }
+
+  .user-stat-card strong {
+    font-size: 21px;
+  }
+
+  .user-topbar {
+    align-items: flex-start;
+  }
+
+  .user-topbar h1 {
+    font-size: 21px;
+  }
+
+  .user-refresh-button {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .user-content-card {
+    padding: 16px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.user-dashboard button:focus-visible {
+  outline: 2px solid #64efa8;
+  outline-offset: 3px;
+}

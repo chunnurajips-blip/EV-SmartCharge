@@ -1,0 +1,680 @@
+/* ==========================================
+   EV-SMARTCHARGE - STATION OWNER DASHBOARD
+========================================== */
+
+.owner-dashboard {
+  min-height: 100vh;
+  padding: 0 6%;
+  color: #ecfff6;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(0, 230, 154, 0.07),
+      transparent 28%
+    ),
+    #07110f;
+}
+
+/* Header */
+
+.owner-header {
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid rgba(0, 230, 154, 0.12);
+}
+
+.owner-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.owner-brand-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  color: #00e69a;
+  background: rgba(0, 230, 154, 0.12);
+  font-size: 23px;
+}
+
+.owner-brand h1 {
+  margin: 0;
+  font-size: 19px;
+  letter-spacing: -0.5px;
+}
+
+.owner-brand p {
+  margin: 5px 0 0;
+  color: #7b9b8e;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+}
+
+.owner-account {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #b5c9bf;
+  font-size: 13px;
+}
+
+.owner-account button {
+  padding: 10px 17px;
+  color: #00e69a;
+  background: rgba(0, 230, 154, 0.08);
+  border: 1px solid rgba(0, 230, 154, 0.25);
+  border-radius: 8px;
+  font-weight: 650;
+}
+
+.owner-account button:hover {
+  background: rgba(0, 230, 154, 0.16);
+}
+
+/* Welcome section */
+
+.owner-welcome {
+  padding: 55px 0 38px;
+}
+
+.owner-welcome h2 {
+  margin: 12px 0;
+  font-size: clamp(27px, 4vw, 38px);
+  letter-spacing: -1px;
+}
+
+.owner-welcome p {
+  color: #91a69c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Section heading */
+
+.owner-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 27px;
+}
+
+.owner-section-heading h2 {
+  margin: 10px 0 0;
+  font-size: 24px;
+}
+
+.owner-station-count {
+  padding: 9px 14px;
+  color: #00e69a;
+  background: rgba(0, 230, 154, 0.08);
+  border: 1px solid rgba(0, 230, 154, 0.18);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* Approval status panels */
+
+.owner-status-panel {
+  max-width: 650px;
+  margin: 20px auto 80px;
+  padding: 32px;
+  border-radius: 15px;
+  background: #0d1b18;
+}
+
+.owner-status-panel h2 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+.owner-status-panel p {
+  color: #a4b9ae;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.owner-status-panel span {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.owner-status-panel.pending {
+  border: 1px solid rgba(255, 180, 84, 0.3);
+}
+
+.owner-status-panel.pending span {
+  color: #ffb454;
+}
+
+.owner-status-panel.rejected {
+  border: 1px solid rgba(255, 100, 124, 0.3);
+}
+
+.owner-status-panel.rejected span {
+  color: #ff647c;
+}
+
+/* Stations */
+
+.owner-stations-section {
+  padding-bottom: 65px;
+}
+
+.owner-station-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.owner-station-card {
+  min-width: 0;
+  padding: 23px;
+  background: #0d1b18;
+  border: 1px solid rgba(0, 230, 154, 0.13);
+  border-radius: 15px;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.owner-station-card:hover {
+  border-color: rgba(0, 230, 154, 0.4);
+  transform: translateY(-3px);
+}
+
+.owner-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 19px;
+}
+
+.owner-card-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: #00e69a;
+  background: rgba(0, 230, 154, 0.1);
+  font-size: 19px;
+}
+
+.owner-status-badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.owner-status-badge.available {
+  color: #00e69a;
+  background: rgba(0, 230, 154, 0.1);
+}
+
+.owner-status-badge.full {
+  color: #ff8797;
+  background: rgba(255, 100, 124, 0.1);
+}
+
+.owner-station-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.owner-location {
+  min-height: 35px;
+  margin-bottom: 22px;
+  color: #91a69c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.owner-station-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 13px 0;
+  color: #91a69c;
+  font-size: 12px;
+}
+
+.owner-station-details strong {
+  color: #e7fff4;
+  text-align: right;
+}
+
+.owner-progress {
+  height: 6px;
+  margin: 17px 0 22px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #20342c;
+}
+
+.owner-progress div {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #00a86b, #00e69a);
+}
+
+/* Update form */
+
+.owner-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.owner-edit-form label {
+  margin-top: 5px;
+  color: #b5c9bf;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.owner-edit-form input,
+.owner-edit-form select {
+  width: 100%;
+  min-height: 43px;
+  padding: 0 12px;
+  color: #ecfff6;
+  background: #10221d;
+  border: 1px solid #263d34;
+  border-radius: 8px;
+  outline: none;
+  font-size: 12px;
+}
+
+.owner-edit-form input:focus,
+.owner-edit-form select:focus {
+  border-color: #00e69a;
+  box-shadow: 0 0 0 3px rgba(0, 230, 154, 0.08);
+}
+
+.owner-edit-form select option {
+  color: #ecfff6;
+  background: #10221d;
+}
+
+.owner-edit-form button {
+  min-height: 44px;
+  margin-top: 9px;
+  color: #04140e;
+  background: #00e69a;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.owner-edit-form button:hover:not(:disabled) {
+  background: #39f5b5;
+}
+
+.owner-edit-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Messages */
+
+.owner-info,
+.owner-empty,
+.owner-error,
+.owner-success {
+  padding: 17px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.owner-info {
+  color: #9eddeb;
+  background: rgba(54, 217, 245, 0.08);
+}
+
+.owner-empty {
+  padding: 30px;
+  color: #91a69c;
+  background: #0d1b18;
+  border: 1px solid rgba(0, 230, 154, 0.12);
+  text-align: center;
+}
+
+.owner-empty h3 {
+  color: #ecfff6;
+}
+
+.owner-error {
+  color: #ff8797;
+  background: rgba(255, 100, 124, 0.1);
+}
+
+.owner-success {
+  color: #5af0b4;
+  background: rgba(0, 230, 154, 0.09);
+}
+
+/* Footer */
+
+.owner-footer {
+  padding: 25px 0;
+  color: #61796e;
+  border-top: 1px solid rgba(0, 230, 154, 0.1);
+  text-align: center;
+  font-size: 11px;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .owner-station-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .owner-dashboard {
+    padding: 0 18px;
+  }
+
+  .owner-header {
+    align-items: flex-start;
+    padding: 17px 0;
+  }
+
+  .owner-brand h1 {
+    font-size: 16px;
+  }
+
+  .owner-account {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .owner-account button {
+    padding: 8px 12px;
+  }
+
+  .owner-welcome {
+    padding: 40px 0 30px;
+  }
+
+  .owner-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .owner-station-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .owner-status-panel {
+    padding: 23px;
+  }
+}
+
+/* ========================================
+   CAPACITY EXPANSION MANAGEMENT
+   DARK EV-SMARTCHARGE THEME
+======================================== */
+
+.owner-capacity-section {
+  margin-top: 40px;
+  padding: 28px;
+  background: #0d1b18;
+  border: 1px solid rgba(0, 230, 154, 0.15);
+  border-radius: 16px;
+  color: #e6f2ee;
+}
+
+.owner-capacity-section .owner-section-heading {
+  margin-bottom: 25px;
+}
+
+.owner-capacity-section .owner-section-heading h2 {
+  color: #e6f2ee;
+}
+
+/* Request Form */
+
+.capacity-request-section {
+  padding: 25px;
+  margin-bottom: 30px;
+  background: #10221d;
+  border: 1px solid rgba(0, 230, 154, 0.14);
+  border-radius: 13px;
+}
+
+.capacity-request-header h3,
+.capacity-history-header h3 {
+  margin: 0 0 10px;
+  color: #00e69a;
+  font-size: 19px;
+}
+
+.capacity-request-header p,
+.capacity-history-header p {
+  margin: 0 0 23px;
+  color: #91aaa0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.capacity-request-form {
+  display: grid;
+  gap: 18px;
+  max-width: 650px;
+}
+
+.capacity-request-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.capacity-request-form label {
+  color: #c6d8cf;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.capacity-request-form input,
+.capacity-request-form select,
+.capacity-request-form textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 14px;
+  color: #ecfff6;
+  background: #091713;
+  border: 1px solid #29453a;
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.capacity-request-form input::placeholder,
+.capacity-request-form textarea::placeholder {
+  color: #718b7e;
+}
+
+.capacity-request-form input:focus,
+.capacity-request-form select:focus,
+.capacity-request-form textarea:focus {
+  border-color: #00e69a;
+  box-shadow: 0 0 0 3px rgba(0, 230, 154, 0.09);
+}
+
+.capacity-request-form select option {
+  color: #ecfff6;
+  background: #10221d;
+}
+
+.capacity-request-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.capacity-request-form button {
+  width: fit-content;
+  min-height: 45px;
+  padding: 12px 22px;
+  color: #04140e;
+  background: #00e69a;
+  border: none;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 750;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.capacity-request-form button:hover:not(:disabled) {
+  background: #39f5b5;
+  transform: translateY(-2px);
+}
+
+.capacity-request-form button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.capacity-request-error {
+  margin: 0;
+  padding: 12px;
+  color: #ff8797;
+  background: rgba(255, 100, 124, 0.09);
+  border: 1px solid rgba(255, 100, 124, 0.2);
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* Request History */
+
+.capacity-history-section {
+  margin-top: 30px;
+}
+
+.capacity-history-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 17px;
+}
+
+.capacity-history-card {
+  min-width: 0;
+  padding: 21px;
+  background: #10221d;
+  border: 1px solid rgba(0, 230, 154, 0.14);
+  border-radius: 12px;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.capacity-history-card:hover {
+  border-color: rgba(0, 230, 154, 0.4);
+  transform: translateY(-2px);
+}
+
+.capacity-history-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.capacity-history-card-header h4 {
+  margin: 0;
+  color: #e6f2ee;
+  font-size: 15px;
+}
+
+.capacity-status {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.capacity-status.pending {
+  color: #ffb454;
+  background: rgba(255, 180, 84, 0.12);
+}
+
+.capacity-status.approved {
+  color: #00e69a;
+  background: rgba(0, 230, 154, 0.12);
+}
+
+.capacity-status.rejected {
+  color: #ff8797;
+  background: rgba(255, 100, 124, 0.12);
+}
+
+.capacity-history-details p {
+  margin: 11px 0;
+  color: #91aaa0;
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.capacity-history-details strong {
+  color: #e6f2ee;
+}
+
+.capacity-history-empty {
+  padding: 28px;
+  color: #91aaa0;
+  background: #10221d;
+  border: 1px solid rgba(0, 230, 154, 0.12);
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .owner-capacity-section {
+    padding: 17px;
+  }
+
+  .capacity-request-section {
+    padding: 17px;
+  }
+
+  .capacity-history-list {
+    grid-template-columns: 1fr;
+  }
+
+  .capacity-request-form button {
+    width: 100%;
+  }
+}
